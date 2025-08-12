@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>[Dein Name] – Grafik & Webdesign Portfolio</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0; padding: 0;
+    background: #f5f5f5;
+    color: #333;
+  }
+  header {
+    background: #0077cc;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0;
+  }
+  main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+  section {
+    margin-bottom: 40px;
+  }
+  h2 {
+    border-bottom: 2px solid #0077cc;
+    padding-bottom: 8px;
+  }
+  .portfolio-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .portfolio-item {
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    flex: 1 1 calc(33% - 10px);
+    min-width: 250px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .portfolio-item .desc {
+    padding: 10px;
+    flex-grow: 1;
+  }
+  footer {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+  }
+  a {
+    color: #0077cc;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>[Dein Name]</h1>
+  <p>Grafikdesign | Webdesign | Branding</p>
+</header>
+
+<main>
+
+<section id="about">
+  <h2>Über mich</h2>
+  <p>Ich bin Freelancer und helfe kleinen und mittelständischen Unternehmen, mit kreativem Design und modernen Webseiten zu wachsen. Mein Fokus liegt auf Logos, Visitenkarten, Flyern, Bannern und individuellen Webprojekten.</p>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio-grid">
+    <div class="portfolio-item">
+      <img src="beispiel-logo.jpg" alt="Logo Beispiel" />
+      <div class="desc">
+        <strong>Logo Design</strong><br />
+        Modernes, minimalistisches Logo für Start-up.
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <img src="beispiel-website.jpg" alt="Website Beispiel" />
+      <div class="desc">
+        <strong>Webseite</strong><br />
+        Responsive Webseite für lokalen Handwerksbetrieb.
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <img src="beispiel-flyer.jpg" alt="Flyer Beispiel" />
+      <div class="desc">
+        <strong>Flyer &amp; Print</strong><br />
+        Werbeflyer für Event und Promotion.
+      </div>
+    </div>
+    <!-- Weitere Projekte hier -->
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Kontakt</h2>
+  <p>Interesse an einem Projekt? Schreiben Sie mir gern eine Nachricht:</p>
+  <p>Email: <a href="mailto:deine.email@example.com">deine.email@example.com</a></p>
+  <p>Telefon: <a href="tel:+491234567890">+49 123 456 7890</a></p>
+  <p>Instagram: <a href="https://instagram.com/deinprofil" target="_blank">@deinprofil</a></p>
+</section>
+
+</main>
+
+<footer>
+  &copy; 2025 [Dein Name] – Alle Rechte vorbehalten
+</footer>
+
+</body>
+</html>
